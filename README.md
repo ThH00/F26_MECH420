@@ -19,7 +19,7 @@
 | 5 | W 09/30 | Fatigue-Life Methods, The linear-elastic fracture mechanics method, The stress-life method and the S-N diagram, The idealized S-N Diagram for Steels, Endurance limit modifying factors | 6.1-6.9 | [Ch6 lecture notes](https://drive.google.com/file/d/1F4Gps9KxB4xKNSmBf61OkfEMGfz5IKbf/view?usp=sharing) | |
 | 6 | M 10/05 | Endurance limit modifying factors, Stress concentration and Notch Sensitivity | 6.9-6.10 | | |
 | 6 | W 10/07 | Characterizing fluctuating stresses, Fatigue failure criteria for fluctuating stresses, Combination of Loading Notes | 6.11-6.12, 6.14 | | |
-| 7 | M 10/12 | Quiz 3 (drop quiz). Intro to Shafts and Components, Shaft Materials, Shaft Layout, Shaft Design for Stress | 7.1-7.4 | [Ch7 lecture notes](https://drive.google.com/file/d/1lIuOn_kNjLLd5RGKKooTMUwj644VgVvq/view?usp=sharing), Ch7 Slides (B. Zoghbi): [7.1-7.5](files/lectures/ch7-zoghbi-slides-7.1-7.5.pdf), [7.8](files/lectures/ch7-zoghbi-slides-7.8.pdf) | |
+| 7 | M 10/12 | Quiz 3 (drop quiz). Intro to Shafts and Components, Shaft Materials, Shaft Layout, Shaft Design for Stress | 7.1-7.4 | [Ch7 lecture notes](files/lectures/ch7-notes.pdf), Ch7 Slides (B. Zoghbi): [7.1-7.5](files/lectures/ch7-zoghbi-slides-7.1-7.5.pdf), [7.8](files/lectures/ch7-zoghbi-slides-7.8.pdf) | |
 | 7 | W 10/14 | Quiz 4 (Ch6). Deflection Considerations | 7.4-7.5 | | HW3 due on October 28 |
 | 8 | M 10/19 | Deflection Considerations, Limits and Fits | 7.8 | | |
 | 8 | W 10/21 | Quiz 5 (Ch7). Limits and Fits | 7.8 | | |
