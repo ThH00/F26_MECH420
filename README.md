@@ -33,8 +33,8 @@
 | 12 | M 11/16 | Force Analysis: Spur, Bevel, Helical and Worm Gears | 13.14-13.17 | | |
 | 12 | W 11/18 | Screws: Thread Standards and Definitions | 8.1 | [Ch8 Slides](files/lectures/ch8-screws-and-power-screws.pptx), [Ch8 Notes](files/lectures/ch8-screws-notes.pdf) | |
 | 13 | M 11/23 | **No class**: Independence Day | | | |
-| 13 | W 11/25 | Finish screw problems (Mechanics of Power Screws), then final exam review | 8.2 | [Final Exam Review](files/review/final-exam-review.pdf) | |
-| 14 | M 11/30 | **Quiz on screws (Ch8), 20 min**, then final exam review | 8 | [Final Exam Review](files/review/final-exam-review.pdf) | |
-| 14 | W 12/02 | **Projects** (20 min), then final exam review. Last day of class. | | [Final Exam Review](files/review/final-exam-review.pdf) | |
+| 13 | W 11/25 | Finish screw problems (Mechanics of Power Screws), then final exam review | 8.2 | [Final Exam Review](files/review/final-exam-review.pdf), [Solutions](files/review/final-exam-review-solutions.pdf) | |
+| 14 | M 11/30 | **Quiz on screws (Ch8), 20 min**, then final exam review | 8 | | |
+| 14 | W 12/02 | **Projects** (20 min), then final exam review. Last day of class. | | | |
 
 *Lectures from Week 9 onward are planned and may shift.*
