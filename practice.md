@@ -28,6 +28,7 @@ Book problems worked in the final exam review (Shigley 11th ed.): 7-22, 7-24, 7-
 ## Previous Exams
 
 - [Midterm Formula Sheet](files/exams/midterm-formula-sheet.pdf)
+- [Final Formula Sheet](files/exams/final-formula-sheet.pdf)
 - Fall 2026 Midterm: [Exam](files/exams/midterm-fall2026.pdf) & [Solutions](files/exams/midterm-fall2026-solution.pdf)
 - Fall 2023 Midterm: [Exam](files/exams/midterm-fall2023.pdf) & [Solutions](files/exams/midterm-fall2023-solution.pdf)
 
