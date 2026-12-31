@@ -27,6 +27,9 @@ nav:
   - label: Resources
     url: /resources.html
     match: /resources.html
+  - label: Advice
+    url: /advice.html
+    match: /advice.html
   - label: Gradescope
     url: https://www.gradescope.com/courses/1370072
     external: true
